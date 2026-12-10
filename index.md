@@ -57,3 +57,5 @@ If this policy changes, the new version will be included in an app update and th
 ## Contact
 
 Questions about this policy: **FochsDev**, fochsdev@gmail.com
+
+This policy is also available online at https://stevenfochs.github.io/dividend-wealth-clock-privacy/
